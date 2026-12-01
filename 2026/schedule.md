@@ -2,9 +2,6 @@
 layout: 2026_default
 year: 2026
 title: Schedule
-# Not built yet: the preliminary program is kept here until the conference
-# assigns the workshop day. Set to true to bring the page back.
-published: false
 ---
 
 <p>The workshop is a full-day event on December 14, 2026, in Osaka. The room is assigned by the conference and will be posted here once confirmed.</p>
@@ -20,15 +17,12 @@ published: false
   <tr><td>09:10 - 09:50</td><td>Keynote 1</td></tr>
   <tr><td>09:50 - 10:30</td><td>Keynote 2</td></tr>
   <tr><td>10:30 - 10:45</td><td>Coffee break</td></tr>
-  <tr><td>10:45 - 11:25</td><td>Oral presentations 1-3</td></tr>
-  <tr><td>11:25 - 12:05</td><td>Keynote 3</td></tr>
-  <tr><td>12:05 - 13:30</td><td>Lunch break</td></tr>
+  <tr><td>10:45 - 11:35</td><td>Oral session 1</td></tr>
+  <tr><td>11:35 - 12:15</td><td>Keynote 3</td></tr>
+  <tr><td>12:15 - 13:30</td><td>Lunch break</td></tr>
   <tr><td>13:30 - 14:10</td><td>Keynote 4</td></tr>
-  <tr><td>14:10 - 14:40</td><td>Oral presentations 4-6</td></tr>
-  <tr><td>14:40 - 15:10</td><td>Challenge overview, winning methods, and awards</td></tr>
-  <tr><td>15:10 - 15:25</td><td>Coffee break</td></tr>
-  <tr><td>15:25 - 16:45</td><td>Poster session &amp; mentoring hours</td></tr>
-  <tr><td>16:45 - 17:20</td><td>Panel discussion: computer vision for developing regions</td></tr>
-  <tr><td>17:20 - 17:30</td><td>Closing remarks</td></tr>
+  <tr><td>14:10 - 15:30</td><td>Oral session 2</td></tr>
+  <tr><td>15:30 - 15:45</td><td>Closing remarks &amp; group photo</td></tr>
+  <tr><td>15:45 - 17:30</td><td>Poster session &amp; networking</td></tr>
 </tbody>
 </table>

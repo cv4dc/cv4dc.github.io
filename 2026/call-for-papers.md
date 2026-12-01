@@ -43,7 +43,7 @@ We offer two submission tracks:
 
 ### 2. Non-Proceedings Track
 - Format: 4–7 pages (excluding references), using the official ACCV 2026 LNCS style files.
-- Welcomes work-in-progress, preliminary findings, insightful negative results, opinion pieces, novel datasets, papers published within the last year, and method reports from the [CV4DC Challenge]({{site.url}}/2026/challenge).
+- Welcomes work-in-progress, preliminary findings, insightful negative results, opinion pieces, novel datasets, and papers published within the last year.
 - Submissions in this track will not be included in the official ACCV proceedings, allowing authors to share their work without affecting eligibility for journal or conference publication elsewhere.
 - Suitable for researchers seeking community feedback, visibility, and collaboration opportunities on evolving or recently completed work.
 

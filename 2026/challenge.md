@@ -2,6 +2,7 @@
 layout: 2026_sidebar
 title: CV4DC 2026 Call for Challenge Problems
 year: 2026
+published: false
 ---
 
 This year CV4DC will not host a benchmark challenge. Instead, we invite **challenge problems**: real, unsolved computer vision problems from developing countries that do not yet have a public benchmark.

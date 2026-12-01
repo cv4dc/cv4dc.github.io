@@ -18,12 +18,12 @@ Much of the world's population lives in settings where vision systems have to wo
 
 CV4DC seeks to foster collaboration, inclusion, and impact in the global vision community by showcasing contributions that address local and global challenges. Participation is open to all, but in the abstract we strongly encourage highlighting contributions from researchers affiliated with developing countries, especially the presenting author.
 
-**What is new in 2026.** After the first edition at ACCV 2024 in Hanoi and the second at ICCV 2025 in Honolulu, CV4DC returns to ACCV and to Asia. We keep the two-track submission model introduced in 2025, and for the first time we are running a [workshop challenge]({{site.url}}/2026/challenge) on resource-constrained computer vision for developing-region applications.
+**What is new in 2026.** After the first edition at ACCV 2024 in Hanoi and the second at ICCV 2025 in Honolulu, CV4DC returns to ACCV and to Asia. We keep the two-track submission model introduced in 2025.
 
-The full day brings together invited talks, oral and poster presentations, the challenge results, a panel discussion, and a dedicated mentoring session where junior researchers can get feedback on their work and careers from senior members of the community.
+The full day brings together invited talks, oral and poster presentations, and a dedicated mentoring session where junior researchers can get feedback on their work and careers from senior members of the community.
 
 - [Call for Papers]({{site.url}}/2026/call-for-papers)
-- [Challenge]({{site.url}}/2026/challenge)
+- [Schedule]({{site.url}}/2026/schedule)
 - [Important Dates]({{site.url}}/2026/dates)
 - [Keynote Speakers]({{site.url}}/2026/keynotes)
 

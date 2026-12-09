@@ -1,46 +1,31 @@
 2026:
+  - name: "Angela Yao"
+    title: "Doing More with Less: Understanding Procedural Video with Scarce Labels and Data"
+    abstract: "Procedural videos are long and fine-grained, so learning from them typically demands large video collections labeled frame by frame. Models trained this way also degrade when deployed in new settings, where fresh labels are hard to obtain. This talk asks how much of that data and annotation we can do without. The first half addresses data: dataset condensation compresses a video training set to a few percent of its size while matching full-data accuracy. The second half addresses labels: test-time adaptation lets a deployed model adjust to new conditions using few or no labels, for example by asking a person to label only the handful of moments where it is most uncertain. Together, these point to video understanding systems that can be built and maintained with modest data and annotation budget."
+    bio: "Angela Yao is a Dean's Chair Associate Professor in the School of Computing at the National University of Singapore, where she leads research on human-centric computer vision and video understanding. She has received Singapore's NRF Investigatorship (2026), NRF Fellowship for AI (2019), and the German Pattern Recognition Award (2018). She completed her PhD at ETH Zurich and previously held a faculty position at the University of Bonn. Angela will serve as Program Chair of CVPR 2027 and ICCV 2029."
+    prez: In Person
+    image: img/2026/people/angela_yao.jpg
+    url: https://www.comp.nus.edu.sg/~ayao/
+    order: 1
+    index: 1
   - name: "Ming-Hsuan Yang"
     title: "Title: TBA"
     abstract: "Abstract: TBA"
     bio: "Ming-Hsuan Yang is a Professor at the University of California, Merced, and a Research Scientist at Google DeepMind, working on visual tracking, recognition, generation, and robust vision models."
     prez: In Person
+    image: img/2026/people/ming_hsuan_yang.jpg
     url: https://faculty.ucmerced.edu/mhyang/
-    order: 1
-    index: 1
-  - name: "Angela Yao"
-    title: "Title: TBA"
-    abstract: "Abstract: TBA"
-    bio: "Angela Yao is a Dean's Chair Associate Professor at the National University of Singapore, working on human-centric vision and video understanding for contextual AI systems in real-world settings."
-    prez: In Person
-    url: https://www.comp.nus.edu.sg/~ayao/
     order: 2
     index: 2
-  - name: "Duong Nguyen Vu"
-    title: "Title: TBA"
-    abstract: "Abstract: TBA"
-    bio: "Duong Nguyen Vu is Vice Provost of Graduate Education at VinUniversity, with research spanning human-centric AI, multi-agent systems, aviation computer vision, generative adversarial learning, and explainable few-shot learning."
-    prez: In Person
+  - name: "Vu N. Duong"
+    title: "From Standing in the Room to Building the Machine: How a Country Like Vietnam Delivers World-Class CV Research"
+    abstract: "This keynote asks how a country without US- or China-scale compute or budget can still deliver world-class AI research, and answers with a three-part argument. It opens with Project VIEWS, the ESPRIT project that first put Vietnamese researchers in the room with the global frontier, establishing that this capability is not a sudden spike but the product of a decades-old open pipeline. The talk then identifies three compounding factors: (1) human capital, illustrated by the AI-20K program, which outputs 1,000 ready-to-deploy AI engineers every 7 weeks, and by the deployment of 500 of them on traffic-scenario simulation and visual data generation for ADAS Level 4 R&D at VinFast; (2) the continuous flow of Vietnamese researchers through top labs worldwide and back; and (3) deliberate problem selection, where Vietnam competes on problems and data where it can actually win. It closes with the next frontier for Vietnamese AI research and a reciprocal call for collaboration with the Japanese and Asian community."
+    bio: "Vu N. Duong is Vice Provost for Graduate Education, and Chief Scientific Officer of Center for AI Research (CAIR) at VinUniversity. Prior to this position he had been Professor of Aerospace Engineering, Director of ATM Research Institute at Nanyang Technological University, Singapore from 2017 to 2025, and Chair Professor, founding Director of John von Neumann Institute of Vietnam National University HCMC from 2010 to 2017. He is currently the Chief Architect of the AI-20K program, which trains and outputs 20,000 AI engineers with practical, deployment-ready skills, and in applied AI work including ADAS Level 4 research. His research interests lie in computer vision / machine learning / generative AI and Air Traffic Management."
+    prez: Online
+    image: img/2026/people/vu_duong.jpg
     url: https://vinuni.edu.vn/people/duong-nguyen-vu-2/
     order: 3
     index: 3
-  - name: "Nguyen Phi Le"
-    title: "Title: TBA"
-    abstract: "Abstract: TBA"
-    bio: "Nguyen Phi Le is an Associate Professor at Hanoi University of Science and Technology and Acting Director of AI4LIFE, HUST, working on AI for environmental science, climate change, and smart healthcare."
-    prez: In Person
-    url: https://ai4life.hust.edu.vn/lenp/
-    order: 4
-    index: 4
-# Awaiting confirmation - uncomment once the talk is confirmed.
-#  - name: "Sai-Kit Yeung"
-#    title: "Title: TBA"
-#    abstract: "Abstract: TBA"
-#    bio: "Sai-Kit Yeung is a Professor at the Hong Kong University of Science and Technology, working on 3D vision, graphics, and AI systems for challenging environments."
-#    prez: In Person
-#    image: img/2024/people/saikit.png
-#    url: https://www.saikit.org/
-#    order: 5
-#    index: 5
 
 2025:
   - name: "Lorenzo Torresani"

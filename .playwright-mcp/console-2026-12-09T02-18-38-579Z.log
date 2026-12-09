@@ -1,0 +1,12 @@
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:266:17
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:285:17
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:304:17
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:323:17
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:342:17
+[   47000ms] ReferenceError: $ is not defined
+    at http://localhost:4000/2026/call-for-papers/:361:17

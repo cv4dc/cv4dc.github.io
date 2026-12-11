@@ -90,12 +90,13 @@ title: Schedule
 
 <div class="pg-row pg-break"><div class="pg-time">12:15</div><div class="pg-body"><div class="pg-title"><i class="fas fa-utensils"></i>&nbsp; Lunch break</div></div></div>
 
-<div class="pg-row pg-session"><div class="pg-time">13:40<small>to 14:30</small></div><div class="pg-body"><div class="pg-card session">
+<div class="pg-row pg-session"><div class="pg-time">13:30<small>to 14:30</small></div><div class="pg-body"><div class="pg-card session">
   <header><span class="pg-tag">Oral session 2</span><h3>VLMs &amp; Driving Scenes</h3></header>
-  <div class="pg-talk"><span class="t">13:40</span><span class="n">Beyond Calibration: A Trajectory-Level Evaluation of Verbalized Confidence in Vision-Language Models</span><span class="pg-spot">Poster 47</span></div>
-  <div class="pg-talk"><span class="t">13:50</span><span class="n">Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification</span><span class="pg-spot">Poster 49</span></div>
-  <div class="pg-talk"><span class="t">14:00</span><span class="n">Balancing Fairness and Utility in CLIP with Query-Adaptive Rewards</span><span class="pg-spot">Poster 55</span></div>
-  <div class="pg-talk"><span class="t">14:10</span><span class="n">Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification</span><span class="pg-spot">Poster 50</span></div>
+  <div class="pg-talk"><span class="t">13:30</span><span class="n">Beyond Calibration: A Trajectory-Level Evaluation of Verbalized Confidence in Vision-Language Models</span><span class="pg-spot">Poster 47</span></div>
+  <div class="pg-talk"><span class="t">13:40</span><span class="n">Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification</span><span class="pg-spot">Poster 49</span></div>
+  <div class="pg-talk"><span class="t">13:50</span><span class="n">Balancing Fairness and Utility in CLIP with Query-Adaptive Rewards</span><span class="pg-spot">Poster 55</span></div>
+  <div class="pg-talk"><span class="t">14:00</span><span class="n">Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification</span><span class="pg-spot">Poster 50</span></div>
+  <div class="pg-talk"><span class="t">14:10</span><span class="n">Selecting Complementary Visual Evidence for Zero-Shot 3D Question Answering</span><span class="pg-spot">Poster 57</span></div>
   <div class="pg-talk"><span class="t">14:20</span><span class="n">PG-D2N: Darkening and Light-Source Decomposition for Low-Resource Day-to-Night Synthesis</span><span class="pg-spot">Poster 51</span></div>
 </div></div></div>
 

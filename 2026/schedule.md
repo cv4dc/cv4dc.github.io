@@ -90,26 +90,28 @@ title: Schedule
 
 <div class="pg-row pg-break"><div class="pg-time">12:15</div><div class="pg-body"><div class="pg-title"><i class="fas fa-utensils"></i>&nbsp; Lunch break</div></div></div>
 
-<div class="pg-row pg-session"><div class="pg-time">13:40<small>to 14:20</small></div><div class="pg-body"><div class="pg-card session">
+<div class="pg-row pg-session"><div class="pg-time">13:40<small>to 14:30</small></div><div class="pg-body"><div class="pg-card session">
   <header><span class="pg-tag">Oral session 2</span><h3>VLMs &amp; Driving Scenes</h3></header>
   <div class="pg-talk"><span class="t">13:40</span><span class="n">Beyond Calibration: A Trajectory-Level Evaluation of Verbalized Confidence in Vision-Language Models</span><span class="pg-spot">Poster 47</span></div>
-  <div class="pg-talk"><span class="t">13:50</span><span class="n">Shared Decoder Updates for Compute-Constrained Vision-Language Inference</span><span class="pg-spot">Poster 48</span></div>
-  <div class="pg-talk"><span class="t">14:00</span><span class="n">Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification</span><span class="pg-spot">Poster 49</span></div>
+  <div class="pg-talk"><span class="t">13:50</span><span class="n">Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification</span><span class="pg-spot">Poster 49</span></div>
+  <div class="pg-talk"><span class="t">14:00</span><span class="n">Balancing Fairness and Utility in CLIP with Query-Adaptive Rewards</span><span class="pg-spot">Poster 55</span></div>
   <div class="pg-talk"><span class="t">14:10</span><span class="n">Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification</span><span class="pg-spot">Poster 50</span></div>
+  <div class="pg-talk"><span class="t">14:20</span><span class="n">PG-D2N: Darkening and Light-Source Decomposition for Low-Resource Day-to-Night Synthesis</span><span class="pg-spot">Poster 51</span></div>
 </div></div></div>
 
-<div class="pg-row pg-break"><div class="pg-time">14:20</div><div class="pg-body"><div class="pg-title"><i class="fas fa-coffee"></i>&nbsp; Coffee break</div></div></div>
+<div class="pg-row pg-break"><div class="pg-time">14:30</div><div class="pg-body"><div class="pg-title"><i class="fas fa-coffee"></i>&nbsp; Coffee break</div></div></div>
 
-<div class="pg-row pg-session"><div class="pg-time">14:35<small>to 15:15</small></div><div class="pg-body"><div class="pg-card session">
-  <header><span class="pg-tag">Oral session 3</span><h3>Imaging, Sensing &amp; Human Activity</h3></header>
-  <div class="pg-talk"><span class="t">14:35</span><span class="n">PG-D2N: Darkening and Light-Source Decomposition for Low-Resource Day-to-Night Synthesis</span><span class="pg-spot">Poster 51</span></div>
-  <div class="pg-talk"><span class="t">14:45</span><span class="n">What Can One Depth Sensor Tell About a Truckload? Sampling, Noise and Occlusion in a Synthetic Testbed</span><span class="pg-spot">Poster 52</span></div>
-  <div class="pg-talk"><span class="t">14:55</span><span class="n">Localization Is Not Enough: Image Fidelity under Progressive Aperture Thinning in Wideband Through-Wall RF Imaging</span><span class="pg-spot">Poster 53</span></div>
-  <div class="pg-talk"><span class="t">15:05</span><span class="n">MyoMechanix: Biomechanically-Grounded Compositional Skilled Activity Understanding and Coaching</span><span class="pg-spot">Poster 54</span></div>
+<div class="pg-row pg-session"><div class="pg-time">14:45<small>to 15:35</small></div><div class="pg-body"><div class="pg-card session">
+  <header><span class="pg-tag">Oral session 3</span><h3>Multimodal Sensing &amp; Human Activity</h3></header>
+  <div class="pg-talk"><span class="t">14:45</span><span class="n">Shared Decoder Updates for Compute-Constrained Vision-Language Inference</span><span class="pg-spot">Poster 48</span></div>
+  <div class="pg-talk"><span class="t">14:55</span><span class="n">What Can One Depth Sensor Tell About a Truckload? Sampling, Noise and Occlusion in a Synthetic Testbed</span><span class="pg-spot">Poster 52</span></div>
+  <div class="pg-talk"><span class="t">15:05</span><span class="n">Evidence-Guided Attention Steering for Audio-Visual Hallucination Mitigation</span><span class="pg-spot">Poster 56</span></div>
+  <div class="pg-talk"><span class="t">15:15</span><span class="n">Localization Is Not Enough: Image Fidelity under Progressive Aperture Thinning in Wideband Through-Wall RF Imaging</span><span class="pg-spot">Poster 53</span></div>
+  <div class="pg-talk"><span class="t">15:25</span><span class="n">MyoMechanix: Biomechanically-Grounded Compositional Skilled Activity Understanding and Coaching</span><span class="pg-spot">Poster 54</span></div>
 </div></div></div>
 
-<div class="pg-row pg-highlight"><div class="pg-time">15:15</div><div class="pg-body"><div class="pg-title"><i class="fas fa-trophy"></i>&nbsp; Best Presenter Award, closing remarks &amp; group photo</div></div></div>
+<div class="pg-row pg-highlight"><div class="pg-time">15:35</div><div class="pg-body"><div class="pg-title"><i class="fas fa-trophy"></i>&nbsp; Best Presenter Award, closing remarks &amp; group photo</div></div></div>
 
-<div class="pg-row pg-keynote"><div class="pg-time">15:30<small>to 17:30</small></div><div class="pg-body"><div class="pg-card"><span class="pg-tag">Rooms 1002 &amp; 1003</span><div class="pg-title">Poster session &amp; networking</div><div class="pg-sub">Posters in Room 1003 · Pre-recorded videos in Room 1002</div></div></div></div>
+<div class="pg-row pg-keynote"><div class="pg-time">15:50<small>to 17:30</small></div><div class="pg-body"><div class="pg-card"><span class="pg-tag">Room 1003</span><div class="pg-title">Poster session &amp; networking</div><div class="pg-sub">Papers presented remotely have their videos on this website</div></div></div></div>
 
 </div>

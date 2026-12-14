@@ -6,6 +6,9 @@ title: Schedule
 
 <style>
   .pg { --navy: #13426b; --red: #c0213b; --cream: #fbf6e6; --ink: #1f2933; --muted: #6b7380; --line: #e4e7ec; color: var(--ink); max-width: 920px; margin: 0 auto; padding-bottom: 56px; }
+  .pg-photos { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--navy); color: #fff; border-radius: 10px; padding: 14px 18px; margin: 8px 0 16px; }
+  .pg-photos a { color: #fff; font-weight: 600; background: var(--red); border-radius: 999px; padding: 6px 16px; white-space: nowrap; text-decoration: none; }
+  .pg-photos a:hover { opacity: .9; color: #fff; }
   .pg-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 32px; }
   .pg-fact { background: var(--cream); border-radius: 10px; padding: 14px 16px; border-top: 3px solid var(--navy); }
   .pg-fact i { color: var(--red); margin-right: 6px; }
@@ -62,6 +65,8 @@ title: Schedule
 
 <div class="pg">
 
+<div class="pg-photos"><span><i class="fas fa-camera"></i>&nbsp; Photos from the workshop are up</span><a href="https://photos.app.goo.gl/vBxBp1v8qwoREy8j6" target="_blank" rel="noopener">View photos</a></div>
+
 <div class="pg-facts">
   <div class="pg-fact"><div class="k"><i class="far fa-calendar"></i>Date</div><div class="v">December 14, 2026</div><div class="s">Full day, Osaka</div></div>
   <div class="pg-fact"><div class="k"><i class="fas fa-microphone"></i>Talks</div><div class="v">Room 1002</div><div class="s">8 min talk + 2 min Q&amp;A</div></div>
@@ -111,7 +116,7 @@ title: Schedule
   <div class="pg-talk"><span class="t">15:25</span><span class="n">MyoMechanix: Biomechanically-Grounded Compositional Skilled Activity Understanding and Coaching</span><span class="pg-spot">Poster 54</span></div>
 </div></div></div>
 
-<div class="pg-row pg-highlight"><div class="pg-time">15:35</div><div class="pg-body"><div class="pg-title"><i class="fas fa-trophy"></i>&nbsp; Best Presenter Award, closing remarks &amp; group photo</div></div></div>
+<div class="pg-row pg-highlight"><div class="pg-time">15:35</div><div class="pg-body"><div class="pg-title"><i class="fas fa-trophy"></i>&nbsp; Best Presenter Award, closing remarks &amp; group photo <a href="https://photos.app.goo.gl/vBxBp1v8qwoREy8j6" target="_blank" rel="noopener" style="font-size:14px;font-weight:400;margin-left:6px;"><i class="fas fa-camera"></i> Photos</a></div></div></div>
 
 <div class="pg-row pg-keynote"><div class="pg-time">15:50<small>to 17:30</small></div><div class="pg-body"><div class="pg-card"><span class="pg-tag">Room 1003</span><div class="pg-title">Poster session &amp; networking</div><div class="pg-sub">Papers presented remotely have their videos on this website</div></div></div></div>
 
